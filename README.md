@@ -43,6 +43,11 @@
 <table width="100%">
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
+<td align="center"><b>2026-12-21</b></td>
+<td align="center" valign="top"><small>-</small></td>
+<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-21/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-21/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>Lush green park with manicured bushes and trees</small></td>
+</tr>
+<tr>
 <td align="center"><b>2026-12-20</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-20/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-20/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>班夫的美景</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-20/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-20/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>brown rocky mountain beside body of water during daytime</small></td>
@@ -87,11 +92,6 @@
 <td align="center"><b>2026-12-12</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-12/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-12/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>身形虽小，强健坚韧</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-12/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-12/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>sunset scenery</small></td>
-</tr>
-<tr>
-<td align="center"><b>2026-12-11</b></td>
-<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-11/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-11/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>礼赞节日宠儿</small></td>
-<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-11/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-11/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>Nature Perú </small></td>
 </tr>
 </table>
 <!-- WALLPAPER_INDEX_END -->
