@@ -43,6 +43,11 @@
 <table width="100%">
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
+<td align="center"><b>2026-12-26</b></td>
+<td align="center" valign="top"><small>-</small></td>
+<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-26/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-26/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>brown concrete building near green trees under cloudy sky during daytime</small></td>
+</tr>
+<tr>
 <td align="center"><b>2026-12-25</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-25/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-25/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>去户外透透气</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-25/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-25/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>A dirt road with a mountain in the background</small></td>
@@ -86,12 +91,6 @@
 <td align="center"><b>2026-12-17</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-17/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-17/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>灵感闪耀的光芒</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-17/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-17/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>a mountain covered in clouds and trees on a cloudy day</small></td>
-</tr>
-<tr>
-<td align="center"><b>2026-12-16</b></td>
-<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-16/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-16/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>沿途皆是风景</small></td>
-<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-16/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-16/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>Took this photo 2008 on a trip to swiss. Panorama of six vertical shots stitched together. 
-1/400 sec / f.8 / ISO 200 / Nikon D70</small></td>
 </tr>
 </table>
 <!-- WALLPAPER_INDEX_END -->
