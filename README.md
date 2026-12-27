@@ -43,6 +43,11 @@
 <table width="100%">
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
+<td align="center"><b>2026-12-27</b></td>
+<td align="center" valign="top"><small>-</small></td>
+<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-27/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-27/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>green grass field near body of water during daytime</small></td>
+</tr>
+<tr>
 <td align="center"><b>2026-12-26</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-26/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-26/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>冰山诞生的地方</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-26/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-26/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>brown concrete building near green trees under cloudy sky during daytime</small></td>
@@ -86,11 +91,6 @@
 <td align="center"><b>2026-12-18</b></td>
 <td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-18/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-18/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>黑白相映的冬天</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-18/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-18/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>Karamsad</small></td>
-</tr>
-<tr>
-<td align="center"><b>2026-12-17</b></td>
-<td align="center" valign="top"><a href="docs/wallpapers/bing/2026-12/2026-12-17/image.jpg"><img src="docs/wallpapers/bing/2026-12/2026-12-17/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>灵感闪耀的光芒</small></td>
-<td align="center" valign="top"><a href="docs/wallpapers/unsplash/2026-12/2026-12-17/image.jpg"><img src="docs/wallpapers/unsplash/2026-12/2026-12-17/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>a mountain covered in clouds and trees on a cloudy day</small></td>
 </tr>
 </table>
 <!-- WALLPAPER_INDEX_END -->
