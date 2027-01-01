@@ -44,7 +44,7 @@
 <tr><th width="15%">日期</th><th width="42%">Bing 🔍</th><th width="42%">Unsplash 📷</th></tr>
 <tr>
 <td align="center"><b>2027-01-01</b></td>
-<td align="center" valign="top"><small>-</small></td>
+<td align="center" valign="top"><a href="docs/wallpapers/bing/2027-01/2027-01-01/image.jpg"><img src="docs/wallpapers/bing/2027-01/2027-01-01/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>群峰挺立，湖光映照</small></td>
 <td align="center" valign="top"><a href="docs/wallpapers/unsplash/2027-01/2027-01-01/image.jpg"><img src="docs/wallpapers/unsplash/2027-01/2027-01-01/thumb.jpg" width="100%" style="border-radius:10px;"></a><br /><small>A rocky mountain peak framed by autumn foliage against a clear blue sky</small></td>
 </tr>
 <tr>
